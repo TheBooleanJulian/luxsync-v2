@@ -211,6 +211,7 @@ const FontStyle = () => (
     .bento-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
+      grid-auto-flow: dense;
       gap: var(--gap);
       padding: 0 32px;
     }
@@ -1174,7 +1175,7 @@ body::after{content:'';position:fixed;inset:0;background-image:repeating-linear-
 .filter-btn{font-family:var(--font-mono);font-size:9px;letter-spacing:.18em;text-transform:uppercase;padding:5px 14px;background:transparent;border:1px solid var(--border);color:var(--muted);cursor:pointer;transition:all .2s;border-radius:20px}
 .filter-btn:hover{color:var(--text);border-color:var(--accent-mid)}
 .filter-btn.active{color:var(--accent);border-color:var(--accent);box-shadow:0 0 12px var(--accent-glow);background:var(--accent-dim)}
-.bento-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);padding:0 32px}
+.bento-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-flow:dense;gap:var(--gap);padding:0 32px}
 .gc-2x1{grid-column:span 2}.gc-1x2{grid-row:span 2}.gc-2x2{grid-column:span 2;grid-row:span 2}.gc-3x1{grid-column:span 3}
 .photo-card{position:relative;overflow:hidden;cursor:pointer;background:var(--surface);border-radius:var(--radius);transition:opacity .4s,box-shadow .4s;aspect-ratio:1;width:100%}
 .photo-card:hover{box-shadow:0 0 32px var(--accent-dim)}
