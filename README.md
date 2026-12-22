@@ -10,6 +10,11 @@
 
 </div>
 
+> **Archived (December 2026).** Superseded by [luxsync-v3](https://github.com/TheBooleanJulian/luxsync-v3)
+> ([luxsync-v3.thebooleanjulian.dev](https://luxsync-v3.thebooleanjulian.dev)). This repository is read-only.
+> **Demo:** [luxsync-v2.thebooleanjulian.dev](https://luxsync-v2.thebooleanjulian.dev). The app is fully client-side, so the
+> demo is the real thing: edits stay in your browser's `localStorage`.
+
 ---
 
 ## What it does
@@ -42,7 +47,13 @@ This is an earlier, client-only iteration of the LuxSync gallery concept — eve
 
 ## Screenshots
 
-_Screenshots coming soon._
+| Gallery | Detail view |
+|---|---|
+| ![Bento gallery](docs/screenshots/01-gallery.png) | ![Detail modal](docs/screenshots/02-detail.png) |
+
+Edit mode, with drag handles, edit/delete buttons and the publish bar:
+
+![Edit mode](docs/screenshots/03-edit-mode.png)
 
 ## Quick Start
 
@@ -64,6 +75,7 @@ luxsync-v2/
 ├── PhotoGallery.jsx       # All components and styles (single-file)
 ├── index.html
 ├── vite.config.js
+├── wrangler.jsonc        # Cloudflare Workers static assets for the archive demo
 └── package.json
 ```
 
@@ -80,6 +92,8 @@ luxsync-v2/
 
 ## Changelog
 
+- **2026-12-22**: Fixed the bento grid leaving empty cells beside wide cards (`grid-auto-flow: dense`, in the app and in
+  the exported HTML). Removed a stray `requirements.txt`. Added screenshots and the archive site. Archived.
 - **2026-08-18** — Renamed page title to "LuxSync"
 - **2026-04-08** — Comprehensive README rewrite documenting edit mode, drag-and-drop, and export features
 - **2026-03-12** — Initial commit: React + Vite bento-grid photo gallery with edit mode, drag-and-drop, and static HTML export
